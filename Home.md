@@ -1,2 +1,2 @@
 ## Create reducer
-- [ ] Ensure `action` immutability
+- [x] Ensure `action` immutability
